@@ -83,3 +83,10 @@
 .av-about-copy{background:#d1ae8c88}
 .av-service-list article{background:#fff9eb33}
 @media(max-width:767px){.av-section{background-size:360px 360px,450px 450px,100% 100%}.av-navigation-section{background:#fbf5e9}}
+
+/* Keep the detailed service sections visually grouped under one heading. */
+.av-hypnotherapy-section,.av-akashic-section,.av-psychic-section,.av-regression-section,.av-astrology-section,.av-mediumship-section,.av-vaastu-section,.av-numerology-section{--paper-wash:#fff6e978;--surface:#f3e4cc;--surface-light:#fff9ee99}
+.av-service-heading{margin-bottom:54px}
+.av-service-heading h2{margin-bottom:16px}
+.av-service-heading>p:last-child{margin-bottom:0}
+@media(max-width:767px){.av-service-heading{margin-bottom:36px}}

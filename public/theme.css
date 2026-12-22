@@ -120,7 +120,7 @@ body{background:#fcf4e8;color:#3c302b;font-family:system-ui,-apple-system,"Segoe
 .av-intention-section{background-color:#f7ead9;background-image:url('/art/ribbons.svg');background-size:cover;background-position:center}
 .av-intention{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:35px;align-items:center}
 .av-intention h2{font-size:36px}.av-intention p:last-child{margin-bottom:0}
-.av-hypnotherapy-section{background:#fff7eb}
+.av-hypnotherapy-section,.av-akashic-section,.av-psychic-section,.av-astrology-section,.av-mediumship-section,.av-vaastu-section,.av-numerology-section{background:#fff7eb}
 .av-layout .av-feature-image{border-radius:5px 90px 5px 5px}
 .av-soul-work-section{background-color:#d9bea5;background-image:radial-gradient(ellipse at top right,#f3e0c333,transparent 65%)}
 .av-soul-work-section .av-two{gap:28px}
@@ -139,3 +139,22 @@ body{background:#fcf4e8;color:#3c302b;font-family:system-ui,-apple-system,"Segoe
 .av-layout [hidden]{display:none!important}
 @media(max-width:1000px){.av-intention{grid-template-columns:70px minmax(0,1fr);gap:25px}.av-intention>.av-button{grid-column:2;justify-self:start}}
 @media(max-width:767px){.av-welcome-section .av-hero{gap:0}.av-layout .av-hero-image{height:410px;margin:0 0 24px;border-radius:90px 10px 10px 10px}.av-hero-copy{padding:35px 0}.av-intention{grid-template-columns:1fr;text-align:center}.av-intention>img{margin:auto;width:65px;height:auto}.av-intention>.av-button{grid-column:1;justify-self:center}.av-intention h2{font-size:32px}.av-soul-work-section article{padding:25px}.av-two article+article{padding:25px}.av-layout .av-regression-photo{height:330px}.av-symbol-art img{max-width:260px}.av-layout{font-size:17px;line-height:1.75}.av-service-list article{padding:23px}.av-service-list h3{font-size:26px}.av-section{padding:55px 0!important}.av-announcement-section{padding:11px 0!important}.av-navigation-section{padding:13px 0!important}.av-welcome-section{padding:0!important}.av-copyright-section{padding:18px 0!important}}
+
+/* Founder profile and areas of exploration */
+.av-expertise-section{background-color:#f3e4d1;background-image:radial-gradient(ellipse at 90% 8%,#fff9ed99,transparent 55%)}
+.av-expertise-section .av-centered{max-width:880px}
+.av-expertise-intro{max-width:900px;margin:0 auto 38px;text-align:center}
+.av-expertise-intro h3{font-size:30px}
+.av-expertise-intro p:last-child{margin-bottom:0}
+.av-concerns-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.av-concerns-grid article{padding:23px 20px;background:#fff9f0aa;border:1px solid var(--client-line);border-radius:4px}
+.av-concerns-grid h3{font-size:21px;margin-bottom:11px}
+.av-concerns-grid p{font-size:15px;line-height:1.6;margin:0}
+.av-expertise-close{max-width:850px;margin:34px auto 0!important;text-align:center;font-family:Georgia,"Times New Roman",serif;font-size:24px;line-height:1.5}
+@media(max-width:1000px){.av-concerns-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.av-concerns-grid{grid-template-columns:1fr;gap:12px}.av-concerns-grid article{padding:19px}.av-expertise-intro h3{font-size:26px}.av-expertise-close{font-size:21px}}
+
+.av-money{border-bottom:2px solid #765638}
+
+.av-intention-section{border-bottom:2px solid #765638}
+.av-aura-section{display:none!important}
