@@ -39,11 +39,19 @@ if(exploreTargets.length){
   }else{
     const exploreObserver=new IntersectionObserver(entries=>{
       entries.forEach(entry=>{
-        if(entry.isIntersecting){
-          if(entry.target.matches('.av-concerns-grid article')){
+        if(entry.target.matches('.av-concerns-grid article')){
+          const mobileView=window.matchMedia('(max-width:767px)').matches;
+          if(entry.isIntersecting){
             const cards=[...document.querySelectorAll('.av-expertise-section .av-concerns-grid article')];
-            entry.target.style.setProperty('--explore-delay',`${cards.indexOf(entry.target)*80}ms`);
+            entry.target.style.setProperty('--explore-delay',String(cards.indexOf(entry.target)*80)+'ms');
+            entry.target.classList.add('is-visible');
+            if(!mobileView)exploreObserver.unobserve(entry.target);
+          }else if(mobileView){
+            entry.target.classList.remove('is-visible');
           }
+          return;
+        }
+        if(entry.isIntersecting){
           entry.target.classList.add('is-visible');
           exploreObserver.unobserve(entry.target);
         }
